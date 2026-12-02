@@ -23,6 +23,6 @@ This has been tested on a Google Pixel 5, and it should work on most other andro
   <img src="screenshots/total-tickets.webp" width="280" alt="Reviewing the total ticket value">
 </p>
 
-## Demo Video!
+## Demo Video! (Click to watch)
 
 [![Watch the demo video](screenshots/scan-ticket.webp)](https://assets.mileshilliard.com/mass-lottery-counter/demo.mp4)
