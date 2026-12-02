@@ -20,10 +20,6 @@ This has been tested on a Google Pixel 5, and it should work on most other andro
 
 <p align="center">
   <img src="screenshots/ticket.webp" width="320" alt="Lottery ticket showing the TKT # number">
-</p>
-
-<p align="center">
-  <img src="screenshots/scan-ticket.webp" width="280" alt="Scanning a lottery ticket with the app">
   <img src="screenshots/total-tickets.webp" width="280" alt="Reviewing the total ticket value">
 </p>
 
