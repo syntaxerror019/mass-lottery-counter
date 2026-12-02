@@ -29,6 +29,4 @@ This has been tested on a Google Pixel 5, and it should work on most other andro
 
 ## Demo Video!
 
-<video controls>
-<source src="https://assets.mileshilliard.com/mass-lottery-counter/demo.mp4" type="video/mp4">
-</video>
+[![Watch the demo video](screenshots/scan-ticket.webp)](https://assets.mileshilliard.com/mass-lottery-counter/demo.mp4)
