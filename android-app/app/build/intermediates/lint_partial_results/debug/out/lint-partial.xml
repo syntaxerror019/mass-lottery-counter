@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.2.2" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.example.ticketreader.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnsafeImplicitIntentLaunch">
+            <map id="actionsSent">
+                    <map id="android.intent.action.VIEW (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/ticketreader/AboutFragment.kt"
+                            line="61"
+                            column="27"
+                            startOffset="2184"
+                            endLine="61"
+                            endColumn="69"
+                            endOffset="2226"/>
+                    </map>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <entry
+            name="model"
+            string="attr[actionBarSize(R)],color[surface_dark(U),brand_blue_dark(U),text_primary(U),on_blue(U),icon_background(U),brand_blue(U),outline(U),surface_dark_2(U),text_secondary(U),bg_dark(U)],drawable[bg_icon_button(U),bg_panel(U),ic_camera(U),ic_edit(U),ic_delete(U),ic_arrow_back(U),ic_help(U),ic_ticket(U),ic_settings(U),bg_logo(U)],id[valueGrid(U),helpButton(U),previewView(U),numberText(U),summaryTitle(D),action_camera_to_settings(R),finishButton(U),fpsValue(U),websiteButton(U),summaryText(U),accelDetail(U),creditText(D),tallyTotal(U),btnFast(U),action_camera_to_value(R),latencyValue(U),aboutFragment(U),action_camera_to_about(R),statsRow(U),reviewFragment(U),editValuesButton(U),confidenceValue(U),readText(U),scanGuideView(U),hitsValue(U),action_camera_to_review(R),versionText(U),tallyCount(U),keepOnSwitch(U),ticketCrop(U),topBar(U),bottomPanel(U),action_settings_to_about(R),openHelpButton(U),resetTallyButton(U),valuesSummary(U),emptyText(U),action_help(U),valueInput(U),settingsFragment(U),leftCountText(U),modelToggle(U),overlayView(U),action_settings_to_camera(R),githubButton(U),statusHint(U),confidenceSlider(U),tallyValue(U),summaryTotal(U),valueFragment(U),btnBalanced(U),editNumberButton(U),modelDetail(U),captureButton(U),reviewList(U),valueText(U),nav_graph(D),leftValueText(U),btnNnapi(U),btnAuto(U),nav_host_fragment(U),engineDetail(U),doneButton(U),toolbar(U),settingsButton(U),statsSwitch(U),btnAccurate(U),valueInputLayout(U),subtitleView(U),ticketImage(U),accelToggle(U),btnCpu(U),cameraFragment(U)],layout[fragment_settings(U),dialog_ticket_values(U),fragment_value(U),fragment_review(U),activity_main(U),fragment_camera(U),item_review_ticket(U),fragment_about(U)],menu[menu_settings(U)],mipmap[ic_launcher_foreground(U),ic_launcher(U)],navigation[nav_graph(U)],plurals[ticket_count(U)],string[privacy_body(U),settings(U),help_url(U),app_version(U),help_title(U),open_github(U),settings_credit(U),about(U),source_body(U),help_body(U),open_help_guide(U),visit_website(U),source_title(U),about_subtitle(U),app_name(U),help(U),credits_body(U),website_url(U),github_url(U),privacy_title(U),credits_title(U)],style[Theme_TicketReader(U),SectionTitle(U),SectionCaption(U),StatLabel(U),Theme_Material3_Dark_NoActionBar(R),StatValue(U),ThemeOverlay_Material3_MaterialAlertDialog(R),Widget_Material3_TextInputLayout_OutlinedBox(R),Widget_Material3_Button_OutlinedButton(R),ThemeOverlay_TicketReader_MaterialAlertDialog(U)];5e^a^0^10^3^6c^82^1^7^81^88^b^e^6^71^9,5f^1^87^3,60^a^0^10^3^1^7^8^9^b^e^6,61^a^0^10^3^9^4^6,62^a^69,63^c^14^12^6^79^3^9^b^7a^11^6c^13^d^4^85^83^f,64^1^7^8^3^9,65^a^0^10^3^72^14^12^6^79^78^9^1^7^6f^81^74^82^75^4^7e^6b^7f^7b^76^88^77^73^70,66^11^7a^3,68^5^67,69^5d^3c^25^46^28^72,80^84^6^4^2^1^3^8^9^7^a^89,81^3,82^9,83^9,85^3,89^86^3;;;"/>
+    </map>
+
+</incidents>

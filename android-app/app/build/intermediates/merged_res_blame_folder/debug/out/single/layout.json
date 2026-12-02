@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "com.example.ticketreader.app-mergeDebugResources-51:/layout/fragment_camera.xml",
+        "source": "com.example.ticketreader.app-main-54:/layout/fragment_camera.xml"
+    },
+    {
+        "merged": "/home/miles/.gradle/daemon/8.5/com.example.ticketreader.app-mergeDebugResources-51:/layout/fragment_value.xml",
+        "source": "/home/miles/.gradle/daemon/8.5/com.example.ticketreader.app-main-54:/layout/fragment_value.xml"
+    },
+    {
+        "merged": "/home/miles/.gradle/daemon/8.5/com.example.ticketreader.app-mergeDebugResources-51:/layout/fragment_review.xml",
+        "source": "/home/miles/.gradle/daemon/8.5/com.example.ticketreader.app-main-54:/layout/fragment_review.xml"
+    },
+    {
+        "merged": "com.example.ticketreader.app-mergeDebugResources-51:/layout/fragment_review.xml",
+        "source": "com.example.ticketreader.app-main-54:/layout/fragment_review.xml"
+    },
+    {
+        "merged": "com.example.ticketreader.app-mergeDebugResources-51:/layout/item_review_ticket.xml",
+        "source": "com.example.ticketreader.app-main-54:/layout/item_review_ticket.xml"
+    },
+    {
+        "merged": "/home/miles/.gradle/daemon/8.5/com.example.ticketreader.app-mergeDebugResources-51:/layout/fragment_camera.xml",
+        "source": "/home/miles/.gradle/daemon/8.5/com.example.ticketreader.app-main-54:/layout/fragment_camera.xml"
+    },
+    {
+        "merged": "com.example.ticketreader.app-mergeDebugResources-51:/layout/fragment_value.xml",
+        "source": "com.example.ticketreader.app-main-54:/layout/fragment_value.xml"
+    },
+    {
+        "merged": "/home/miles/.gradle/daemon/8.5/com.example.ticketreader.app-mergeDebugResources-51:/layout/fragment_settings.xml",
+        "source": "/home/miles/.gradle/daemon/8.5/com.example.ticketreader.app-main-54:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.example.ticketreader.app-mergeDebugResources-51:/layout/fragment_about.xml",
+        "source": "com.example.ticketreader.app-main-54:/layout/fragment_about.xml"
+    },
+    {
+        "merged": "/home/miles/.gradle/daemon/8.5/com.example.ticketreader.app-mergeDebugResources-51:/layout/activity_main.xml",
+        "source": "/home/miles/.gradle/daemon/8.5/com.example.ticketreader.app-main-54:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.ticketreader.app-mergeDebugResources-51:/layout/fragment_settings.xml",
+        "source": "com.example.ticketreader.app-main-54:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "/home/miles/.gradle/daemon/8.5/com.example.ticketreader.app-mergeDebugResources-51:/layout/dialog_ticket_values.xml",
+        "source": "/home/miles/.gradle/daemon/8.5/com.example.ticketreader.app-main-54:/layout/dialog_ticket_values.xml"
+    },
+    {
+        "merged": "/home/miles/.gradle/daemon/8.5/com.example.ticketreader.app-mergeDebugResources-51:/layout/item_review_ticket.xml",
+        "source": "/home/miles/.gradle/daemon/8.5/com.example.ticketreader.app-main-54:/layout/item_review_ticket.xml"
+    },
+    {
+        "merged": "/home/miles/.gradle/daemon/8.5/com.example.ticketreader.app-mergeDebugResources-51:/layout/fragment_about.xml",
+        "source": "/home/miles/.gradle/daemon/8.5/com.example.ticketreader.app-main-54:/layout/fragment_about.xml"
+    }
+]

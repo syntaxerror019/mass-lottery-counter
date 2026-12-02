@@ -1,0 +1,6 @@
+path: /home/miles/Documents/mass-lottery/dataset
+train: images/train
+val: images/val
+nc: 1
+names:
+  0: ticket_number
