@@ -18,22 +18,13 @@ android-app/captures/
 *.keystore
 keystore.properties
 
-# Python virtual environment and caches
+# Python environment and caches
 .venv/
 venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .ipynb_checkpoints/
-
-# Training outputs and local datasets
-runs/
-dataset/
-images/
-labels/
-train.log
-*.log
-*.pt
 
 # OS/editor junk
 .DS_Store
